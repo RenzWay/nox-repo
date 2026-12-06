@@ -1,0 +1,38 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Nox
+Label: Nox
+Codename: nox-resolute
+Date: Sun, 06 Dec 2026 05:05:14 UTC
+Architectures: amd64
+Components: main
+Description: Repo Nox OS untuk Ubuntu resolute
+MD5Sum:
+ 4e28b6c93678c8d90d90d7d1151d9d2a 456 main/binary-amd64/Packages
+ 714705a06146532aad749e0533ff7f2d 344 main/binary-amd64/Packages.gz
+ e996a108038cac5eb2e21bfd67a3dec7 106 main/binary-amd64/Release
+SHA1:
+ f90c1bdabcedcc3475a2f85003fda77d5a28e424 456 main/binary-amd64/Packages
+ 6d94acd24314f7adae748b4dbc500b6af066031b 344 main/binary-amd64/Packages.gz
+ a29bab9cebea7316f6385333e37c9e83955c8c36 106 main/binary-amd64/Release
+SHA256:
+ 740d06af0affdec7e4a4bbd8c5dac98d8fb44d4b903a4172fd8214fc49b7654b 456 main/binary-amd64/Packages
+ 0b3edf9f99e0062bd50900b7e1672628f07af0ff35aced3b272c6621b3308ec5 344 main/binary-amd64/Packages.gz
+ 0b2c102f6f8d4e81eff79983c49240052c459bb8f31f5bddfa940223152a62a6 106 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEE4MfVH+gXCeqjrqYadsgx+EbmU2wFAmsU7QsACgkQdsgx+Ebm
+U2zd/g//SRpeSF7lLPdtVd2Q+ruyS1GlWvXvtyfA+SeYpZ+UGaPBAXxzCkd0TPJz
+VrGOROzDjGiK9rAOamcdmOYFCmkeq+n/4QOzix5r9daQy0r/hSASs5gh8eNDfpwK
+Ua+siQCVXzTotpWVTbEfRCQM9J1v246FJDt1YDEBwvz4XOby+xwMvlYVQfpf1ln7
+HD+oXmEUayFoKrH3HQoGUuwkk0JdKRSlHD033VqmVMnWt/YwR5EoSwN3WMRJSFhI
+lRDCJVcMVQjZLnVKqv7ChIMY30H3qFdkBjEEWrIlycN5fRxC7VN7g+jKimM2fX/i
+Woi5S8AQFkSUSxUSl2Cy+41F9bVdeUlLv+eUapTUePf/cl69VO7ZZp8as/UJRlBC
+tAU7p4aCSI6tTGbiaWnj0DMcCXlNWh/wyLeb3+nsa4iH2ykohVcfwC/Pk/nlAxAm
+A/R4k66bwlMawTk6O/P+g5jYkGGOapjGkQxlPW9JJR2DNdIDGpEPV5K+PkUb9xzK
+HrCIGi9HpruFHeMpcQgYK6VAcx9Xw5S3YSHZ5UBbZgk0sEtXNmY9/eN68DqrqGG3
+GMOmAwhZPL0mxaUbYxxDMrGkLoAc2hUpbUOh2a210SbyxsD37+lH23qCcAv/Awud
+lT1yGuFMF7gc2sAEWMdxWamtnSsxhQ25/R48Nj65bBiRu2NzL0w=
+=eTTm
+-----END PGP SIGNATURE-----

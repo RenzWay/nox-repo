@@ -1,0 +1,14 @@
+Package: nox-tes
+Version: 1.0
+Architecture: all
+Maintainer: Nox OS <narendradikaprasoca10@gmail.com>
+Priority: optional
+Section: utils
+Filename: pool/main/n/nox-tes/nox-tes_1.0_all.deb
+Size: 876
+SHA256: 4165f5388422e5832dfcae251b96829eba4716414ded9dde0ffa31f971dc683e
+SHA1: 83e6d51be53625e888f36c8e841596caf798265b
+MD5sum: ab2995886d9f31381abdf2637840462f
+Description: Paket percobaan repo Nox OS
+ Paket kecil untuk mengecek apakah repo Nox OS berfungsi.
+

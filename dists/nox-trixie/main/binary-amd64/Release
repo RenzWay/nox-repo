@@ -1,0 +1,5 @@
+Component: main
+Origin: Nox
+Label: Nox
+Architecture: amd64
+Description: Repo Nox OS untuk Debian trixie

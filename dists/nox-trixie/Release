@@ -1,0 +1,19 @@
+Origin: Nox
+Label: Nox
+Codename: nox-trixie
+Date: Sun, 06 Dec 2026 05:05:09 UTC
+Architectures: amd64
+Components: main
+Description: Repo Nox OS untuk Debian trixie
+MD5Sum:
+ 4e28b6c93678c8d90d90d7d1151d9d2a 456 main/binary-amd64/Packages
+ 714705a06146532aad749e0533ff7f2d 344 main/binary-amd64/Packages.gz
+ 94baeaf75d9412e7af679f5e7b041090 104 main/binary-amd64/Release
+SHA1:
+ f90c1bdabcedcc3475a2f85003fda77d5a28e424 456 main/binary-amd64/Packages
+ 6d94acd24314f7adae748b4dbc500b6af066031b 344 main/binary-amd64/Packages.gz
+ 3b61d83b73f65e784954586e643fcf00150176d1 104 main/binary-amd64/Release
+SHA256:
+ 740d06af0affdec7e4a4bbd8c5dac98d8fb44d4b903a4172fd8214fc49b7654b 456 main/binary-amd64/Packages
+ 0b3edf9f99e0062bd50900b7e1672628f07af0ff35aced3b272c6621b3308ec5 344 main/binary-amd64/Packages.gz
+ fece75a9a646b0e1b914f1a7067faa780c05d2b373b05c53c9a7d9e704d72ab6 104 main/binary-amd64/Release
